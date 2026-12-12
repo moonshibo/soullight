@@ -8,4 +8,6 @@ To rebuild on a Windows x64 development machine with Python 3.12 and the source 
 .\source\build-windows.ps1
 ```
 
-The script uses the Windows .NET Framework C# compiler for the launcher. The game logic and audio remain in Python. For a USB check, copy the complete submission folder, launch the copied executable, and open the MP4 on the target Windows PC.
+The script uses the Windows .NET Framework C# compiler for the launcher. The game logic and audio remain in Python. Keep the source and game folders together when rebuilding. Close any running instance before replacing the executable.
+
+For a USB check, copy the submission folder to the target Windows PC. Launch `SoulLight.exe`, check the audio and verify that Continue opens the saved journey after relaunch.

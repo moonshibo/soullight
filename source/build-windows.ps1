@@ -23,7 +23,7 @@ try {
     & robocopy $pygame "$payload\site-packages\pygame" /E /XD tests __pycache__ /NFL /NDL /NJH /NJS /NP | Out-Null
     if ($LASTEXITCODE -ge 8) { throw 'Could not copy Pygame CE.' }
     Set-Content -LiteralPath "$payload\python312._pth" -Value @('Lib', 'DLLs', 'site-packages', 'source') -Encoding ASCII
-    Copy-Item -LiteralPath "$PSScriptRoot\main.py", "$PSScriptRoot\audio.py" -Destination "$payload\source"
+    Copy-Item -LiteralPath "$PSScriptRoot\main.py", "$PSScriptRoot\audio.py", "$PSScriptRoot\lumi.py", "$PSScriptRoot\journey.py" -Destination "$payload\source"
     Copy-Item -LiteralPath "$PSScriptRoot\assets" -Destination "$payload\source" -Recurse
     Add-Type -AssemblyName System.IO.Compression.FileSystem
     $archive = Join-Path $stage 'payload.zip'
