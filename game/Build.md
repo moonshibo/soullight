@@ -1,8 +1,8 @@
 # Windows build
 
-The submission executable is `SoulLight.exe`. Double-click it on Windows x64. It extracts its bundled runtime to a temporary directory for the play session and removes that directory when the game closes.
+The build script creates `game/SoulLight.exe` locally. Git ignores executable files in this folder. Double-click the finished build on Windows x64 to play.
 
-To rebuild on a Windows x64 development machine with Python 3.12 and the source requirements installed, run this from the project root:
+On Windows x64, follow the [Python 3.12 setup instructions](../README.md#run-the-source) through the dependency installation step. Then run the following command from the project root.
 
 ```powershell
 .\source\build-windows.ps1

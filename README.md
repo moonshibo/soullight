@@ -6,11 +6,11 @@ Guide Lumi through five darkened worlds, restore the lanterns and lead lost soul
 
 | Folder | Contents |
 | --- | --- |
-| `game/` | `SoulLight.exe`, the standalone Windows x64 game |
+| `game/` | [Windows build instructions](game/Build.md) and local build output |
 | `source/` | Python and Pygame CE source, art and audio assets, and Windows build files |
 | `docs/` | [Game Development Documentation](docs/Soul_Light_GDD.md) in Markdown |
 
-Open `game/SoulLight.exe` and press Enter. The executable bundles Python and Pygame CE. Progress is stored in `%LOCALAPPDATA%\SoulLight\progress.json`.
+[Run the source](#run-the-source) or [build the Windows executable](game/Build.md) locally. Press Enter at the title screen. Progress is stored in `%LOCALAPPDATA%\SoulLight\progress.json`.
 
 ## Group 4
 

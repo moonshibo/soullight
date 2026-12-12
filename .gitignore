@@ -3,6 +3,6 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Local walkthrough recordings and alternate Windows build
+# Local walkthrough recordings and Windows builds
 /video/*.mp4
-/game/SoulLight-Swat.exe
+/game/*.exe
